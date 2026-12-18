@@ -1,15 +1,23 @@
 # Cánh Tay Robot Điều Khiển Bằng Tín Hiệu sEMG (ESP32-S3 + TinyML)
-
-> Đề tài Nghiên cứu Khoa học Sinh viên — Mã số: **`27-SV-2026-VT2`**  
+ 
 > Học viện Công nghệ Bưu chính Viễn thông (PTIT — Cơ sở TP.HCM, Khoa Viễn Thông 2)
 
 [![MCU](https://img.shields.io/badge/MCU-ESP32--S3%20N16R8-blue.svg)](https://www.espressif.com/en/products/socs/esp32-s3)
 [![Framework](https://img.shields.io/badge/Framework-Arduino%20%2F%20FreeRTOS-00979D.svg)](https://www.freertos.org/)
 [![Edge AI](https://img.shields.io/badge/Edge%20AI-Edge%20Impulse%20(TinyML)-6B4FBB.svg)](https://edgeimpulse.com/)
 [![Logger](https://img.shields.io/badge/Logger-Python%20%2F%20PySide6-3776AB.svg)](https://doc.qt.io/qtforpython-6/)
+[![Demo Video](https://img.shields.io/badge/Demo-YouTube-FF0000?logo=youtube&logoColor=white)](https://youtu.be/INzyjHpB2M4)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Hệ thống bàn tay giả 5 ngón in 3D chi phí thấp hướng tới hỗ trợ người khuyết tật chi trên dưới khuỷu tay, thực hiện trọn vẹn chuỗi xử lý tại biên (Edge): thu nhận tín hiệu điện cơ bề mặt (**sEMG**) 4 kênh từ cẳng tay → lọc nhiễu lưới điện 50/100 Hz → phân loại 5 cử chỉ bằng mô hình **TinyML** chạy trực tiếp trên **ESP32-S3** hai nhân → điều khiển **5 servo MG90S** qua mạch **PCA9685** kết hợp phản hồi lực nắm chống kẹt bằng **4 cảm biến FSR400**.
+
+---
+
+## Demo thực tế
+
+[![Demo Cánh Tay Robot sEMG](https://img.youtube.com/vi/INzyjHpB2M4/hqdefault.jpg)](https://youtu.be/INzyjHpB2M4)
+
+> Xem video demo trực tiếp trên YouTube: [youtu.be/INzyjHpB2M4](https://youtu.be/INzyjHpB2M4)
 
 ---
 
@@ -216,18 +224,12 @@ NCKH_EMG/
 
 ---
 
-## Nhóm thực hiện & Tài liệu tham khảo
-
-- **Đề tài:** Thiết kế và thi công cánh tay robot cho người khuyết tật dưới khuỷu tay, điều khiển bằng tín hiệu cơ (EMG) với khả năng điều khiển độc lập từng ngón tay, cổ tay và lực nắm (`27-SV-2026-VT2`).
-- **Giảng viên hướng dẫn:** ThS. Lê Chu Khẩn
-- **Nhóm sinh viên thực hiện:** Lê Quang (Chủ trì), Nguyễn Cao Quốc Huy, Trần Phúc Thịnh, Nguyễn Đình Vũ, Lê Khánh Duy — Khoa Viễn Thông 2, Học viện Công nghệ Bưu chính Viễn thông (Cơ sở TP.HCM).
-
-**Tài liệu chính trong repo:**
+## Tài liệu chính trong repo:
 - [Báo cáo tổng kết đề tài (PDF)](docs/27-SV-2026-VT2_final.pdf)
 - [Datasheet Muscle Sensor v3](docs/Datasheet%20Muscle%20Sensor%20v3.pdf)
 - [ESP32-S3 N16R8 User Guide](docs/ESP32-S3-N16R8_User_Guide.pdf)
 
-**Tham khảo khoa học & kỹ thuật:**
+## Tham khảo khoa học & kỹ thuật:
 1. H. J. Hermens et al., *"Development of recommendations for SEMG sensors and sensor placement procedures (SENIAM)"*, J. Electromyogr. Kinesiol., 2000.
 2. B. Hudgins, P. Parker, and R. N. Scott, *"A new strategy for multifunction myoelectric control"*, IEEE Trans. Biomed. Eng., 1993.
 3. K. Englehart and B. Hudgins, *"A robust, real-time control scheme for multifunction myoelectric control"*, IEEE Trans. Biomed. Eng., 2003.
